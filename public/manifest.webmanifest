@@ -1,0 +1,15 @@
+{
+  "name": "INDRA — Alat Indera Digital",
+  "short_name": "INDRA",
+  "description": "Ukur yang terlihat, dengarkan yang tersembunyi. HP menjadi alat indera digital.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#03110f",
+  "theme_color": "#03110f",
+  "lang": "id",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
