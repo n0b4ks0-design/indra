@@ -217,6 +217,6 @@ describe('Detektif: parsing balasan', () => {
 
   it('menolak balasan tanpa dugaan', () => {
     expect(() => parseDetectiveAnswer('{"alternatif":[]}')).toThrow();
-    expect(() => parseDetectiveAnswer('bukan json')).not.toThrow; // placeholder tidak dipakai
+    expect(() => parseDetectiveAnswer('bukan json')).toThrow();
   });
 });
